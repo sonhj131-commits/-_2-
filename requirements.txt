@@ -1,0 +1,6 @@
+streamlit
+kiwipiepy
+matplotlib
+requests
+transformers
+torch
